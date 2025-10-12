@@ -1,0 +1,92 @@
+# 编译产物 (Compiled Object files)
+*.o
+*.obj
+*.elf
+
+# 可执行文件 (Executables)
+*.exe
+*.out
+*.app
+
+# 预编译头文件 (Precompiled Headers)
+*.gch
+*.pch
+
+# 库文件 (Libraries)
+*.lib
+*.a
+*.la
+*.lo
+*.dll
+*.so
+*.so.*
+*.dylib
+
+# 调试和分析 (Debug & Profiling)
+*.dSYM/
+*.su
+*.idb
+*.pdb
+*.ilk
+*.log
+vgcore.*
+core
+core.*
+
+# 汇编文件（通常是生成的）(Generated Assembly)
+*.s
+*.asm
+
+# 依赖文件 (Dependency files)
+*.d
+*.dep
+
+# 构建系统生成的文件 (Build system generated files)
+compile_commands.json
+Makefile.in
+*.cmake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+.ninja_deps
+.ninja_log
+
+# IDE 和编辑器配置 (IDE & Editor configurations)
+.vscode/
+.vs/
+*.swp
+*.swo
+*~
+.idea/
+*.code-workspace
+.cache/
+.clangd-cache/
+
+# 操作系统生成的文件 (OS generated files)
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# 备份文件 (Backup files)
+*.bak
+*.backup
+*.old
+*.orig
+
+# 临时文件 (Temporary files)
+*.tmp
+*.temp
+~*
+
+# 测试输出 (Test outputs)
+test_output/
+*.test
+
+# 其他 (Others)
+*.stackdump
+
